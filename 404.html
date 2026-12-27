@@ -4,81 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#161512" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161616" media="(prefers-color-scheme: dark)">
   <meta name="robots" content="noindex">
   <title>Page not found - James Stevenson</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="preload" as="font" type="font/woff2" href="/fonts/newsreader-normal-400-600.woff2" crossorigin>
-  <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-normal-400-600.woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <header class="site-header">
-    <div class="page-shell header-inner">
-      <a href="/" class="site-brand">
-        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
-          <defs>
-            <mask id="brand-o">
-              <rect width="32" height="32" fill="#fff"/>
-              <path d="M1 17 A14 5 0 0 0 29 17" transform="rotate(-28 15 17)" fill="none" stroke="#000" stroke-width="5.2"/>
-            </mask>
-          </defs>
-          <path d="M1 17 A14 5 0 0 1 29 17" transform="rotate(-28 15 17)" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
-          <circle cx="15" cy="17" r="8.2" fill="var(--accent)" mask="url(#brand-o)"/>
-          <path d="M1 17 A14 5 0 0 0 29 17" transform="rotate(-28 15 17)" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
-          <circle class="brand-titan" cx="25.58" cy="9.25" r="3.3" fill="var(--accent-warm)"/>
-        </svg>
-        <span>James Stevenson</span>
-      </a>
-      <nav class="site-nav" aria-label="Primary">
-        <ul>
-          <li><a href="/#about">About</a></li>
-          <li><a href="/#writing">Writing</a></li>
-          <li><a href="/#background">Background</a></li>
-          <li><a href="/#contact">Say hi</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <div class="page">
+    <nav class="back-nav" aria-label="Back">
+      <a href="/"><span aria-hidden="true">&larr;</span> James Stevenson</a>
+    </nav>
 
-  <main class="page-shell">
-    <section class="hero">
-      <svg class="not-found-mark" viewBox="0 0 32 32" aria-hidden="true">
-        <defs>
-          <mask id="nf-o">
-            <rect width="32" height="32" fill="#fff"/>
-            <path d="M1 17 A14 5 0 0 0 29 17" transform="rotate(-28 15 17)" fill="none" stroke="#000" stroke-width="5.2"/>
-          </mask>
-        </defs>
-        <path d="M1 17 A14 5 0 0 1 29 17" transform="rotate(-28 15 17)" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linecap="round"/>
-        <circle cx="15" cy="17" r="8.2" fill="var(--accent)" mask="url(#nf-o)"/>
-        <path d="M1 17 A14 5 0 0 0 29 17" transform="rotate(-28 15 17)" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linecap="round"/>
-        <circle cx="25.58" cy="9.25" r="3.3" fill="none" stroke="var(--accent-warm)" stroke-width="1.6" stroke-dasharray="2.4 2"/>
-      </svg>
-      <p class="hero-eyebrow">404</p>
-      <h1 id="main-content" tabindex="-1">Page not found.</h1>
+    <main id="main-content" tabindex="-1">
+      <h1>Page not found.</h1>
       <p>
-        This page may have tunneled elsewhere. You can head back to the <a href="/">homepage</a> or read <a href="/schrodingers-kitten.html">Schr&ouml;dinger&rsquo;s Kitten</a>.
+        This page may have tunneled elsewhere. Head back to the <a href="/">homepage</a>, read <a href="/schrodingers-kitten.html">Schr&ouml;dinger's Kitten</a>, or browse <a href="/comicjk/">comicjk</a>.
       </p>
-    </section>
-  </main>
+    </main>
 
-  <footer class="site-footer">
-    <div class="page-shell">
-      <div class="footer-inner">
-        <span>James Stevenson &middot; New York City</span>
-        <div class="footer-links">
-          <a href="/">Home</a>
-          <a href="https://scholar.google.com/citations?user=AsYBcFIAAAAJ&amp;hl=en" rel="me">Google Scholar</a>
-          <a href="https://github.com/jminuse" rel="me">GitHub</a>
-        </div>
-      </div>
-      <p class="footer-disclaimer">Personal site; views are my own.</p>
-    </div>
-  </footer>
+    <footer class="site-footer">
+      <p>Personal site; views are my own.</p>
+    </footer>
+  </div>
 </body>
 </html>

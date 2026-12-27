@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <style>
-    .planet { fill: #2b5942; }
-    .ring { stroke: #1f1d19; }
-    .moon { fill: #9e5630; }
+    .planet { fill: #161616; }
+    .ring { stroke: #525252; }
+    .moon { fill: #d97706; }
     @media (prefers-color-scheme: dark) {
-      .planet { fill: #7db897; }
-      .ring { stroke: #f0ece4; }
-      .moon { fill: #d9936a; }
+      .planet { fill: #e5e5e5; }
+      .ring { stroke: #a3a3a3; }
+      .moon { fill: #f59e0b; }
     }
   </style>
   <defs>
@@ -18,5 +18,5 @@
   <path class="ring" d="M1 17 A14 5 0 0 1 29 17" transform="rotate(-28 15 17)" fill="none" stroke-width="2.4" stroke-linecap="round"/>
   <circle class="planet" cx="15" cy="17" r="8.2" mask="url(#o)"/>
   <path class="ring" d="M1 17 A14 5 0 0 0 29 17" transform="rotate(-28 15 17)" fill="none" stroke-width="2.4" stroke-linecap="round"/>
-  <circle class="moon" cx="25.58" cy="9.25" r="3.3"/>
+  <circle class="moon" cx="25.58" cy="9.25" r="3.4"/>
 </svg>
