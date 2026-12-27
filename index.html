@@ -1,75 +1,205 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Machine learning pre-launch checklist</title>
-<meta charset="UTF-8">
-<link id="favicon" rel="shortcut icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAgBAMAAACfnVd0AAAABGdBTUEAALGPC/xhBQAAAAd0SU1FB+MFCgYYLE8XJJAAAAAwUExURf///////////////////////////////////////////////////////////////06vuEAAAAAPdFJOUwAQIjJEVGZ2iZmru83d7446S4UAAAABYktHRA8YugDZAAABAElEQVQYGc3BPUrDYACA4fdr0h9rxThLsRcQnF10EgehuUEyC9J6AKWLm2DwAvEKnkCdHCw0OkqLHd1afyIaaz8T8zd8OYDPQ8KgkPVGoYFPoWOHf2Rv1CVXOh3eEqldVj7JueesOoT20eZk1t9BmwLCoyxJlSYm6FOgblObk2rMgGYPqEMjINXxEbvPxJY/QKyEYDDr350YxNqv4MoQQl6TOxuDK0No0iH3dEFClzYZIW0SmjTJlGWLlDQJ7RBZ+CFz1QP0eyJLX2S2PODIILLmk6kGiIMuf6wXcpvD/iEx16PQxEG1gS5bKJoBiwGqToB1g6r9UP02UFVGj9uofgHZN1ADZgl4RQAAACV0RVh0ZGF0ZTpjcmVhdGUAMjAxOS0wNS0xMFQwNjoyNDo0NCswMDowMOxZt3kAAAAldEVYdGRhdGU6bW9kaWZ5ADIwMTktMDUtMTBUMDY6MjQ6NDQrMDA6MDCdBA/FAAAAEHRFWHRsYXRleABqXHRleHR7LX1lrbIw+QAAAAx0RVh0Y29sb3IARkZGRkZGt13syQAAAA50RVh0cmVzb2x1dGlvbgAyNjM6JIPGAAAAAElFTkSuQmCC">
-<style>
-input[type=checkbox] {
-	font-size:1em;
-}
-body {
-	white-space:pre-wrap;
-	margin:auto;
-	max-width:70ch;
-	padding:2ch;
-	background:#EEE;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>James Stevenson - Senior Staff Research Engineer in NYC</title>
+  <meta name="description" content="Personal website of James Stevenson, Senior Staff Research Engineer leading CBRN Responsibility Engineering at Google DeepMind in NYC.">
+  <link rel="canonical" href="https://jminuse.github.io/">
+  <meta property="og:title" content="James Stevenson">
+  <meta property="og:description" content="Senior Staff Research Engineer at Google DeepMind in NYC. AI safety, computational chemistry, and principled approximations.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jminuse.github.io/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body><h1>Machine learning pre-launch checklist</h1>
-If this hasn't happened to you yet, you're wiser than I will ever be: I launch a big training run, and come back hours, days, or even weeks later to find useless results. What could I have done?
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-This is a list of things to do right before firing off your machine learning algorithm. Think of it as a pre-launch checklist. The executive summary is, "What basic facts do I know about this problem that the algorithm doesn't know?"
+  <header class="site-header">
+    <div class="page-shell header-inner">
+      <a href="./" class="site-brand">James Stevenson</a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#background">Background</a></li>
+          <li><a href="#writing">Writing</a></li>
+          <li><a href="#contact">Say hi</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-<ol><li><b><input type="checkbox">Set bounds on "reasonable" inputs</b>
+  <main class="page-shell">
+    <section class="hero" id="about">
+      <p class="hero-eyebrow">New York City &middot; Senior Staff Research Engineer</p>
+      <h1 id="main-content" tabindex="-1">Hi, I'm James Stevenson.</h1>
+      <p class="hero-lead">
+        I lead the CBRN Responsibility Engineering team at <strong>Google DeepMind</strong>, working with scientists and engineers to build safeguards against chemical, biological, radiological, and nuclear risks.
+      </p>
+      <p>
+        Most of my work has been about principled approximations. Before AI safety, I spent nine years at Schr&ouml;dinger building machine learning models for batteries and drug discovery, powering all-atom simulations that have to run for trillions of steps without blowing up. Before that, I got my PhD in Chemical Engineering at Cornell, where I also worked with astronomers to propose and simulate a possible membrane structure for life on Saturn's moon Titan.
+      </p>
 
-You probably have an idea of what reasonable data is - and your training set may already have violated it.
+      <div class="hero-links">
+        <a href="#contact">Get in touch <span class="arrow arrow-down" aria-hidden="true">&darr;</span></a>
+        <a href="https://scholar.google.com/citations?user=AsYBcFIAAAAJ&amp;hl=en">Google Scholar <span class="arrow" aria-hidden="true">&nearr;</span></a>
+        <a href="https://github.com/jminuse">GitHub <span class="arrow" aria-hidden="true">&nearr;</span></a>
+      </div>
+    </section>
 
-For example, check for datapoints with features that are very similar, but with labels that are very different. 
+    <section class="section" id="connect">
+      <h2>Always happy to talk about</h2>
+      <ul class="topic-list" role="list">
+        <li>
+          <span class="topic-marker" aria-hidden="true">&sect;</span>
+          <span><strong>AI safety &amp; catastrophic risk</strong>: Why static safety benchmarks are always fighting the last war, and how to bring high-reliability principles like PACE (Probe, Alert, Challenge, Escalate) into AI safety engineering.</span>
+        </li>
+        <li>
+          <span class="topic-marker" aria-hidden="true">&sect;</span>
+          <span><strong>ML &amp; computational science</strong>: Physical chemistry, chemical physics, and the long history of people trying to avoid doing quantum mechanics.</span>
+        </li>
+        <li>
+          <span class="topic-marker" aria-hidden="true">&sect;</span>
+          <span><strong>Biking &amp; NYC</strong>: Favorite routes across the five boroughs and beyond.</span>
+        </li>
+      </ul>
+    </section>
 
-To state the obvious, the optimizer will not be able to tell that these datapoints are mistakes. If they're really wild, it will think they're the most important part. And it will steamroll the rest of the training while trying to fit the impossible. 
+    <section class="section" id="background">
+      <h2>Experience &amp; Education</h2>
 
-</li><li><b><input type="checkbox">Set bounds on "reasonable" outputs</b>
+      <ol class="timeline" role="list">
+        <li class="timeline-item">
+          <div class="timeline-header">
+            <h3 class="timeline-role">Senior Staff Research Engineer <span class="timeline-org">- Google DeepMind</span></h3>
+            <span class="timeline-dates">2025-Present</span>
+          </div>
+          <p class="timeline-desc">
+            Leading an AI Responsibility engineering team focused on CBRN safeguards.
+          </p>
+        </li>
 
-There are always some kind of bounds on the outputs. If you're like me, you may only think of these bounds once you read your outputs and begin to curse fate.
+        <li class="timeline-item">
+          <div class="timeline-header">
+            <h3 class="timeline-role">Senior Principal Scientist &amp; Tech Lead <span class="timeline-org">- Schr&ouml;dinger</span></h3>
+            <span class="timeline-dates">2016-2025</span>
+          </div>
+          <p class="timeline-desc">
+            Developed machine learning approximations for quantum mechanics, and discovered a strange behavior that may explain how the top lithium-ion battery designs work: in the right solvents, positive lithium ions don't repel; they cluster together in a way that makes batteries more stable (<a href="https://doi.org/10.1038/s41586-026-11138-7"><em>Nature</em>, 2026</a>). Also worked on other battery simulation and drug discovery projects, including coupled-torsion solvers used in developing Morphic's IBD drug MORF-057 (Morphic was acquired by Eli Lilly for $3.2B).
+          </p>
+        </li>
 
-So, try to imagine that moment now, and add some bounds. Simplest way is to rewind or just kill the optimizer once they're exceeded.
+        <li class="timeline-item">
+          <div class="timeline-header">
+            <h3 class="timeline-role">PhD, Chemical Engineering <span class="timeline-org">- Cornell University</span></h3>
+            <span class="timeline-dates">2011-2016</span>
+          </div>
+          <p class="timeline-desc">
+            Paulette Clancy group, thesis: <em>All-Atom Modeling for Solution-Processed Solar Cell Materials</em>. Found a link between Mayer Bond Order and perovskite solar cell precursor solubility.
+          </p>
+        </li>
 
-</li><li><b><input type="checkbox">Limit sensitivity to small changes in input</b>
+        <li class="timeline-item">
+          <div class="timeline-header">
+            <h3 class="timeline-role">BE, Chemical Engineering <span class="timeline-org">- The Cooper Union</span></h3>
+            <span class="timeline-dates">2007-2011</span>
+          </div>
+        </li>
+      </ol>
 
-Few real things you want to model are highly sensitive to small changes in input.
+      <h3 class="subsection-heading">Selected Publications</h3>
+      <ul class="pub-list" role="list">
+        <li class="pub-item">
+          <a class="pub-title" href="https://doi.org/10.1038/s41586-026-11138-7">Evidence for multi-Li<sup>+</sup> clustering in lithium-ion battery electrolytes</a>
+          <p class="pub-meta"><strong>Stevenson, J. M.</strong>, Agarwal, G., Debnath, S., Goldsmith, Z. K., Mondal, M., Svirinovsky-Arbeli, A., et al. &middot; 2026 &middot; <em>Nature</em> 658(8136), 636-642</p>
+        </li>
+        <li class="pub-item">
+          <a class="pub-title" href="https://arxiv.org/abs/2505.06462">Efficient Long-Range Machine Learning Force Fields for Liquid and Materials Properties</a>
+          <p class="pub-meta">Weber, J., Guha, R., Agarwal, G., Wei, Y., Fike, A. A., Xie, X., <strong>Stevenson, J.</strong>, Leswing, K., Halls, M., Abel, R., &amp; Jacobson, L. D. &middot; 2025 &middot; arXiv:2505.06462</p>
+        </li>
+        <li class="pub-item">
+          <a class="pub-title" href="https://openreview.net/forum?id=jtAXitX6dh">Machine learning force field ranking of candidate solid electrolyte interphase structures in Li-ion batteries</a>
+          <p class="pub-meta"><strong>Stevenson, J.</strong> &middot; 2023 &middot; NeurIPS AI4Mat Workshop (Spotlight)</p>
+        </li>
+        <li class="pub-item">
+          <a class="pub-title" href="https://doi.org/10.1021/acs.jctc.8b01026">OPLS3e: Extending force field coverage for drug-like small molecules</a>
+          <p class="pub-meta">Roos, K., Wu, C., Damm, W., Reboul, M., <strong>Stevenson, J.</strong>, Lu, C., et al. &middot; 2019 &middot; J. Chem. Theory Comput. 15(3), 1863-1874</p>
+        </li>
+      </ul>
+      <p class="scholar-note">
+        Full list (20+ publications, 2,200+ citations) on <a href="https://scholar.google.com/citations?user=AsYBcFIAAAAJ&amp;hl=en">Google Scholar</a>.
+      </p>
+    </section>
 
-Sensitivity is closely related to "model capacity": you don't want your model to be capable of far higher variability than the real thing being modeled.
+    <section class="section" id="writing">
+      <h2>Writing &amp; Projects</h2>
+      <ul class="entry-list" role="list">
+        <li>
+          <a class="entry-card" href="schrodingers-kitten.html">
+            <div class="entry-card-top">
+              <span class="entry-card-title">Schr&ouml;dinger's Kitten</span>
+              <span class="entry-card-tag">Essay &middot; Excerpt</span>
+            </div>
+            <p class="entry-card-desc">
+              The True Story of Fake Quantum Mechanics: how chemists spent decades dodging the Schr&ouml;dinger equation with classical approximations called Force Fields.
+            </p>
+          </a>
+        </li>
+        <li>
+          <a class="entry-card" href="https://jminuse.github.io/comicjk/">
+            <div class="entry-card-top">
+              <span class="entry-card-title">comicjk</span>
+              <span class="entry-card-tag">Archive &middot; Webcomic</span>
+            </div>
+            <p class="entry-card-desc">
+              A daily webcomic I wrote and drew on math, history, and literature, which reached ~50,000 daily readers at its peak. Archived on GitHub Pages.
+            </p>
+          </a>
+        </li>
+      </ul>
+    </section>
 
-Check your regularization, and estimate the maximum sensitivity of your model, given your "reasonable" assumptions about your dataset (which you confirmed in steps 1 and 2).
+    <section class="section" id="contact">
+      <h2>Say hi</h2>
+      <div class="contact-box">
+        <p>
+          The best way to reach me is by email:
+        </p>
 
-Consider data augmentation with pseudo-data, based on your existing data, with identical labels but slight variation in features. Even if regularization fails, this will tell the optimizer not to take small differences too seriously.
+        <div class="email-row">
+          <span class="email-display" id="email-display">good.approximations [at] gmail dot com</span>
+          <button type="button" class="copy-btn" id="copy-email-btn" hidden>
+            Copy email
+          </button>
+          <span id="copy-status" class="visually-hidden" role="status" aria-live="polite"></span>
+        </div>
 
-</li><li><b><input type="checkbox">Check what's missing from the training set</b>
+        <p class="contact-note">
+          If we haven't met yet, a short note on how you found me and what you're working on goes a long way. I'm particularly interested in hearing from you if you're working on AI safety.
+        </p>
+      </div>
+    </section>
+  </main>
 
-Think about all plausible inputs. The world is broad and wide! Compare that to your training set, which probably isn't.
+  <footer class="site-footer">
+    <div class="page-shell">
+      <div class="footer-inner">
+        <span>James Stevenson &middot; New York City</span>
+        <div class="footer-links">
+          <a href="https://scholar.google.com/citations?user=AsYBcFIAAAAJ&amp;hl=en">Google Scholar</a>
+          <a href="https://github.com/jminuse">GitHub</a>
+        </div>
+      </div>
+      <p class="footer-disclaimer">Personal site; views are my own.</p>
+    </div>
+  </footer>
 
-If (when) you only have partial coverage, consider data augmentation with some dummy points which at least don't violate your common sense. Make sure they don't conflict with the real data. They may not be right, but they're less wrong than what your optimizer would come up with, since it has no common sense at all. 
-
-</li><li><b><input type="checkbox">Estimate relative importance of the datapoints</b>
-
-Some data is less likely to appear in practice. Some has high uncertainty. Some is that dummy data I've been telling you to add, which has REALLY high uncertainty because you made it up.
-
-These points are useful, but they have the power to distort your results if taken too seriously - and the optimizer will absolutely take them seriously. You have to tell it not to do that. Downweight them in your loss function, with some weight between 0.001 and 1.0 that of the trusted points.
-
-</li><li><b><input type="checkbox">Try a quick internet search...</b>
-
-For example, searching just the name of this checklist, I find:
-<a href="https://machinelearningmastery.com/machine-learning-checklist/">machinelearningmastery.com/machine-learning-checklist</a>
-<a href="https://medium.com/@subhojit20_27731/ml-project-checklist-document-for-my-own-reference-feel-free-to-use-it-if-you-want-reference-408b4b6a8fb9">medium.com/@subhojit20_27731/ml-project-checklist</a>
-
-Filled with good advice! These lists not quite last-minute checklists; more full walkthroughs of how to solve a problem. For people like me, who start building immediately and starting thinking later, a last-minute checklist is more apt. But even I sometimes check the first page of search results, and it mostly turns out to be a good thing. The internet has a lot of smart people, and they've been doing this for a while.
-<i>What has been will be again,
-what has been done will be done again;
-there is nothing new under the sun.</i>
---Ecclesiastes, c. 450-200 BCE
-</li></ol>
-All items checked? Great. Go make that machine learn!
+  <script src="main.js" defer></script>
 </body>
 </html>

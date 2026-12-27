@@ -1,0 +1,83 @@
+(() => {
+  const copyBtn = document.getElementById('copy-email-btn');
+  const displayEl = document.getElementById('email-display');
+  const statusEl = document.getElementById('copy-status');
+
+  if (!copyBtn) return;
+
+  // Reveal the button only when JS is active.
+  copyBtn.hidden = false;
+
+  // Assemble address only on user interaction so no raw mailto sits in the HTML.
+  const parts = ['good.approximations', 'gmail.com'];
+  let resetTimer = null;
+
+  const announce = (msg) => {
+    if (!statusEl) return;
+    statusEl.textContent = '';
+    window.requestAnimationFrame(() => {
+      statusEl.textContent = msg;
+    });
+  };
+
+  const scheduleReset = () => {
+    if (resetTimer) window.clearTimeout(resetTimer);
+    resetTimer = window.setTimeout(() => {
+      copyBtn.textContent = 'Copy email';
+      resetTimer = null;
+    }, 2200);
+  };
+
+  const fallbackCopy = (address) => {
+    const textarea = document.createElement('textarea');
+    textarea.value = address;
+    textarea.setAttribute('readonly', '');
+    textarea.style.position = 'fixed';
+    textarea.style.opacity = '0';
+    document.body.appendChild(textarea);
+    textarea.select();
+    let ok = false;
+    try {
+      ok = document.execCommand('copy');
+    } catch {
+      ok = false;
+    }
+    document.body.removeChild(textarea);
+    return ok;
+  };
+
+  copyBtn.addEventListener('click', async () => {
+    const address = parts.join('@');
+    let copied = false;
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      try {
+        await navigator.clipboard.writeText(address);
+        copied = true;
+      } catch {
+        copied = fallbackCopy(address);
+      }
+    } else {
+      copied = fallbackCopy(address);
+    }
+
+    if (copied) {
+      copyBtn.textContent = 'Copied!';
+      announce('Email address copied to clipboard.');
+      scheduleReset();
+    } else if (displayEl) {
+      // Last-resort fallback: reveal the usable address and select it.
+      displayEl.textContent = address;
+      const range = document.createRange();
+      range.selectNodeContents(displayEl);
+      const selection = window.getSelection();
+      if (selection) {
+        selection.removeAllRanges();
+        selection.addRange(range);
+      }
+      copyBtn.textContent = 'Press Ctrl/Cmd+C';
+      announce('Email address revealed and selected.');
+      scheduleReset();
+    }
+  });
+})();
