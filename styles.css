@@ -534,6 +534,28 @@ a.entry-card:hover .entry-card-title {
   margin: 0;
 }
 
+.entry-card-title-link {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.entry-card-title-link:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.entry-card-sublinks {
+  margin-top: 0.7rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed var(--border);
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+.entry-card-sublinks a {
+  font-weight: 500;
+}
+
 /* Contact / Say hi */
 .contact-box {
   padding: 1.5rem 1.6rem;
