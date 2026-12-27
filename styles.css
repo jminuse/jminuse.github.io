@@ -223,17 +223,80 @@ sub {
   bottom: -0.2em;
 }
 
+/* Intro header + candid portrait */
+.intro-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.intro-meta {
+  min-width: 0;
+}
+
+.intro-portrait {
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.intro-portrait img {
+  display: block;
+  width: 6.75rem;
+  height: 6.75rem;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
 /* Profile links row under H1 */
 .profile-links {
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem 1.1rem;
-  margin-bottom: 1.75rem;
+  margin-bottom: 0;
   font-size: 0.9375rem;
 }
 
 .profile-links a {
   padding-block: 0.15rem;
+}
+
+@media (max-width: 480px) {
+  .intro-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.45rem 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .intro-meta {
+    display: contents;
+  }
+
+  .intro-meta h1 {
+    grid-column: 1;
+    grid-row: 1;
+    margin-bottom: 0;
+  }
+
+  .intro-portrait {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .profile-links {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    gap: 0 0.85rem;
+    font-size: 0.88rem;
+  }
+
+  .intro-portrait img {
+    width: 4.5rem;
+    height: 4.5rem;
+  }
 }
 
 /* Bio */
@@ -418,6 +481,18 @@ sub {
   border-top: 1px solid var(--border);
   font-size: 0.84rem;
   color: var(--muted);
+}
+
+.footer-colophon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.footer-icon {
+  width: 1.125rem;
+  height: 1.125rem;
+  flex-shrink: 0;
 }
 
 @media print {

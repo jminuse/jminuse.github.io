@@ -8,6 +8,11 @@
       .ring { stroke: #a3a3a3; }
       .moon { fill: #f59e0b; }
     }
+    @media print {
+      .planet { fill: #161616; }
+      .ring { stroke: #525252; }
+      .moon { fill: #d97706; }
+    }
   </style>
   <defs>
     <mask id="o">
