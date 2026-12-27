@@ -125,6 +125,9 @@ html {
 
 body {
   margin: 0;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
   background-color: var(--bg);
   color: var(--ink);
   font-family: var(--font-sans);
@@ -133,6 +136,22 @@ body {
   text-align: start;
   -webkit-font-smoothing: antialiased;
   overflow-wrap: break-word;
+}
+
+sup,
+sub {
+  font-size: 0.72em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sup {
+  top: -0.42em;
+}
+
+sub {
+  bottom: -0.22em;
 }
 
 ::selection {
@@ -299,6 +318,8 @@ a:hover {
 
 /* Sections */
 main {
+  flex: 1 0 auto;
+  width: 100%;
   padding-block: clamp(2.5rem, 6vw, 4rem) var(--space-lg);
 }
 
@@ -543,13 +564,25 @@ a.entry-card:hover .entry-card-title {
 }
 
 .entry-card-title-link {
-  color: var(--ink);
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  color: var(--accent);
   text-decoration: none;
 }
 
 .entry-card-title-link:hover {
-  color: var(--accent);
+  color: var(--accent-hover);
   text-decoration: underline;
+}
+
+.entry-card-title-link .arrow {
+  font-size: 0.78em;
+  transition: transform 0.15s ease;
+}
+
+.entry-card-title-link:hover .arrow {
+  transform: translate(2px, -1px);
 }
 
 .entry-card-sublinks {
@@ -727,10 +760,20 @@ a.entry-card:hover .entry-card-title {
   margin-bottom: 1.35rem;
 }
 
+.essay-note {
+  margin-top: 2.25rem;
+  font-size: 0.94rem;
+  color: var(--ink-muted);
+}
+
 .essay-footer-nav {
-  margin-top: 2.75rem;
+  margin-top: 1.75rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--border);
+}
+
+.essay-footer-nav .back-link {
+  margin-bottom: 0;
 }
 
 @media (max-width: 540px) {
