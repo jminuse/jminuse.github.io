@@ -1,15 +1,22 @@
 (() => {
   const copyBtn = document.getElementById('copy-email-btn');
+  const openLink = document.getElementById('open-email-link');
   const displayEl = document.getElementById('email-display');
   const statusEl = document.getElementById('copy-status');
+
+  // Assemble address only in JS so no raw mailto sits in the HTML.
+  const parts = ['good.approximations', 'gmail.com'];
+  const address = parts.join('@');
+
+  if (openLink) {
+    openLink.href = `mailto:${address}`;
+    openLink.hidden = false;
+  }
 
   if (!copyBtn) return;
 
   // Reveal the button only when JS is active.
   copyBtn.hidden = false;
-
-  // Assemble address only on user interaction so no raw mailto sits in the HTML.
-  const parts = ['good.approximations', 'gmail.com'];
   let resetTimer = null;
 
   const announce = (msg) => {

@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161512" media="(prefers-color-scheme: dark)">
   <title>James Stevenson - Senior Staff Research Engineer in NYC</title>
   <meta name="description" content="Personal website of James Stevenson, Senior Staff Research Engineer leading CBRN Responsibility Engineering at Google DeepMind in NYC.">
   <link rel="canonical" href="https://jminuse.github.io/">
@@ -17,10 +19,46 @@
   <meta property="og:image:alt" content="James Stevenson - Senior Staff Research Engineer in NYC">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://jminuse.github.io/#person",
+    "name": "James Stevenson",
+    "url": "https://jminuse.github.io/",
+    "jobTitle": "Senior Staff Research Engineer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Google DeepMind"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Cornell University"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "The Cooper Union"
+      }
+    ],
+    "knowsAbout": [
+      "AI safety",
+      "CBRN safeguards",
+      "Machine learning",
+      "Computational chemistry",
+      "Chemical physics"
+    ],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=AsYBcFIAAAAJ&hl=en",
+      "https://github.com/jminuse"
+    ]
+  }
+  </script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -52,8 +90,8 @@
 
       <div class="hero-links">
         <a href="#contact">Get in touch <span class="arrow arrow-down" aria-hidden="true">&darr;</span></a>
-        <a href="https://scholar.google.com/citations?user=AsYBcFIAAAAJ&amp;hl=en">Google Scholar <span class="arrow" aria-hidden="true">&nearr;</span></a>
-        <a href="https://github.com/jminuse">GitHub <span class="arrow" aria-hidden="true">&nearr;</span></a>
+        <a href="https://scholar.google.com/citations?user=AsYBcFIAAAAJ&amp;hl=en" rel="me">Google Scholar <span class="arrow" aria-hidden="true">&nearr;</span></a>
+        <a href="https://github.com/jminuse" rel="me">GitHub <span class="arrow" aria-hidden="true">&nearr;</span></a>
       </div>
     </section>
 
@@ -133,7 +171,7 @@
         </li>
         <li class="pub-item">
           <a class="pub-title" href="https://doi.org/10.1021/acs.jctc.8b01026">OPLS3e: Extending force field coverage for drug-like small molecules</a>
-          <p class="pub-meta">Roos, K., Wu, C., Damm, W., Reboul, M., <strong>Stevenson, J.</strong>, Lu, C., et al. &middot; 2019 &middot; J. Chem. Theory Comput. 15(3), 1863-1874</p>
+          <p class="pub-meta">Roos, K., Wu, C., Damm, W., Reboul, M., <strong>Stevenson, J.</strong>, Lu, C., et al. &middot; 2019 &middot; <em>J. Chem. Theory Comput.</em> 15(3), 1863-1874</p>
         </li>
       </ul>
       <p class="scholar-note">
@@ -184,9 +222,12 @@
 
         <div class="email-row">
           <span class="email-display" id="email-display">good.approximations [at] gmail dot com</span>
-          <button type="button" class="copy-btn" id="copy-email-btn" hidden>
-            Copy email
-          </button>
+          <div class="email-actions">
+            <a class="email-action-btn" id="open-email-link" href="#contact" hidden>Open email</a>
+            <button type="button" class="copy-btn" id="copy-email-btn" hidden>
+              Copy email
+            </button>
+          </div>
           <span id="copy-status" class="visually-hidden" role="status" aria-live="polite"></span>
         </div>
 
@@ -202,8 +243,8 @@
       <div class="footer-inner">
         <span>James Stevenson &middot; New York City</span>
         <div class="footer-links">
-          <a href="https://scholar.google.com/citations?user=AsYBcFIAAAAJ&amp;hl=en">Google Scholar</a>
-          <a href="https://github.com/jminuse">GitHub</a>
+          <a href="https://scholar.google.com/citations?user=AsYBcFIAAAAJ&amp;hl=en" rel="me">Google Scholar</a>
+          <a href="https://github.com/jminuse" rel="me">GitHub</a>
         </div>
       </div>
       <p class="footer-disclaimer">Personal site; views are my own.</p>
