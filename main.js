@@ -8,6 +8,10 @@
   const parts = ['good.approximations', 'gmail.com'];
   const address = parts.join('@');
 
+  if (displayEl) {
+    displayEl.textContent = address;
+  }
+
   if (openLink) {
     openLink.href = `mailto:${address}`;
     openLink.hidden = false;
@@ -31,6 +35,7 @@
     if (resetTimer) window.clearTimeout(resetTimer);
     resetTimer = window.setTimeout(() => {
       copyBtn.textContent = 'Copy email';
+      copyBtn.classList.remove('is-copied');
       resetTimer = null;
     }, 2200);
   };
@@ -76,7 +81,8 @@
     }
 
     if (copied) {
-      copyBtn.textContent = 'Copied!';
+      copyBtn.textContent = 'Copied';
+      copyBtn.classList.add('is-copied');
       announce('Email address copied to clipboard.');
       scheduleReset();
     } else if (displayEl) {

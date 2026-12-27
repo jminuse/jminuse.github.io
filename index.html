@@ -7,10 +7,10 @@
   <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#161512" media="(prefers-color-scheme: dark)">
   <title>James Stevenson</title>
-  <meta name="description" content="Personal website of James Stevenson. AI safety at Google DeepMind, computational chemistry, and principled approximations.">
+  <meta name="description" content="Personal website of James Stevenson. AI safety at Google DeepMind and computational chemistry.">
   <link rel="canonical" href="https://jminuse.github.io/">
   <meta property="og:title" content="James Stevenson">
-  <meta property="og:description" content="Senior Staff Research Engineer at Google DeepMind in NYC. AI safety, computational chemistry, and principled approximations.">
+  <meta property="og:description" content="Senior Staff Research Engineer at Google DeepMind in NYC. AI safety and computational chemistry.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jminuse.github.io/">
   <meta property="og:image" content="https://jminuse.github.io/og-image.png">
@@ -20,6 +20,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/newsreader-normal-400-600.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/inter-normal-400-600.woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -94,20 +96,20 @@
       <div class="hero-intro">
         <div class="hero-copy">
           <p class="hero-eyebrow">New York City &middot; Senior Staff Research Engineer</p>
-          <h1 id="main-content" tabindex="-1">Hi, I&rsquo;m James Stevenson.</h1>
+          <h1 id="main-content" tabindex="-1">Hi, I&rsquo;m James.</h1>
           <p class="hero-lead">
-            I lead the CBRN Responsibility Engineering team at <strong>Google DeepMind</strong>, working with scientists and engineers to build safeguards against chemical, biological, radiological, and nuclear risks.
+            I lead the CBRN Responsibility Engineering team at <strong>Google DeepMind</strong>, working with fellow scientists and engineers to balance scientific benefits against chemical, biological, radiological, and nuclear risks.
           </p>
         </div>
         <figure class="hero-portrait">
           <picture>
             <source srcset="portrait.webp" type="image/webp">
-            <img src="portrait.jpg" width="480" height="640" alt="Watercolor portrait of James Stevenson smiling on a New York City street" fetchpriority="high" decoding="async">
+            <img src="portrait.jpg" width="480" height="640" alt="Watercolor portrait of James Stevenson smiling on a New York City street" fetchpriority="high">
           </picture>
         </figure>
       </div>
       <p>
-        Most of my work has been about principled approximations. Before AI safety, I spent nine years at Schr&ouml;dinger building machine learning models for batteries and drug discovery, creating all-atom simulations that need to run for billions of steps without blowing up. Before that, I got my PhD in Chemical Engineering at Cornell modeling liquid-processed solar cells, plus (with my friends in the Astronomy department) simulating <a href="https://doi.org/10.1126/sciadv.1400067">possible structures for life on Saturn&rsquo;s moon Titan</a>.
+        Most of my work has been about principled approximations. Before AI safety, I spent nine years at Schr&ouml;dinger building machine learning models for batteries and drug discovery: all-atom simulations that need to run for billions of steps without blowing up. Before that, I got my PhD in Chemical Engineering at Cornell modeling liquid-processed solar cells, plus (with my friends in the Astronomy department) simulating <a href="https://doi.org/10.1126/sciadv.1400067">possible structures for life on Saturn&rsquo;s moon Titan</a>.
       </p>
 
       <div class="hero-links">
@@ -141,11 +143,11 @@
         <li>
           <a class="entry-card" href="schrodingers-kitten.html">
             <div class="entry-card-top">
-              <span class="entry-card-title kitten-title">Schr&ouml;dinger&rsquo;s Kitten</span>
+              <span class="entry-card-title-group"><span class="entry-card-title kitten-title">Schr&ouml;dinger&rsquo;s Kitten</span><span class="arrow arrow-right" aria-hidden="true">&rarr;</span></span>
               <span class="entry-card-tag">Essay &middot; Excerpt</span>
             </div>
             <p class="entry-card-desc">
-              &ldquo;Ever since quantum mechanics was discovered, it has been the goal of chemists to avoid it.&rdquo; The True Story of Fake Quantum Mechanics: how chemists spent decades dodging the Schr&ouml;dinger equation with classical approximations called Force Fields.
+              &ldquo;Ever since quantum mechanics was discovered, it has been the goal of chemists to avoid it.&rdquo; <em>The True Story of Fake Quantum Mechanics.</em>
             </p>
           </a>
         </li>
@@ -156,13 +158,18 @@
               <span class="entry-card-tag">Archive &middot; Webcomic</span>
             </div>
             <p class="entry-card-desc">
-              A 938-strip webcomic I wrote and drew on math, history, and literature, reaching ~50,000 daily readers at its peak.
+              A 938-strip webcomic I wrote and drew on math, history, and literature.
             </p>
+            <figure class="comic-embed">
+              <a class="comic-embed-link" href="https://jminuse.github.io/comicjk/html/641.html">
+                <img src="https://jminuse.github.io/comicjk/Pics/Comic641.gif" width="580" height="389" loading="lazy" alt="Comic strip #641, Materials Science: A stick figure at a chalkboard says the vessel temperature is optimal at 5700 Kelvin. Another asks, &quot;Ok, but isn't steel a vapor at that temperature?&quot; The first sighs, &quot;The physics is willing, but the materials science is weak.&quot;">
+              </a>
+              <figcaption>#641: Materials Science</figcaption>
+            </figure>
             <p class="entry-card-sublinks">
-              Good places to start:
-              <a href="https://jminuse.github.io/comicjk/html/641.html">Materials Science</a> <span aria-hidden="true">&middot;</span>
-              <a href="https://jminuse.github.io/comicjk/html/301.html">Three Hundred and First</a> <span aria-hidden="true">&middot;</span>
-              <a href="https://jminuse.github.io/comicjk/html/894.html">Simulating the Mysterious</a>
+              More favorites:
+              <a href="https://jminuse.github.io/comicjk/html/301.html">Three Hundred and First (#301)</a> <span aria-hidden="true">&middot;</span>
+              <a href="https://jminuse.github.io/comicjk/html/894.html">Simulating the Mysterious (#894)</a>
             </p>
           </div>
         </li>
@@ -179,7 +186,7 @@
             <span class="timeline-dates">2025-Present</span>
           </div>
           <p class="timeline-desc">
-            Leading an AI Responsibility engineering team focused on CBRN safeguards.
+            Leading an AI safety engineering team that makes CBRN safeguards and science evals.
           </p>
         </li>
 
@@ -228,6 +235,10 @@
         <li class="pub-item">
           <a class="pub-title" href="https://doi.org/10.1021/acs.jctc.8b01026">OPLS3e: Extending force field coverage for drug-like small molecules</a>
           <p class="pub-meta">Roos, K., Wu, C., Damm, W., Reboul, M., <strong>Stevenson, J.</strong>, Lu, C., et al. &middot; 2019 &middot; <em>J. Chem. Theory Comput.</em> 15(3), 1863-1874</p>
+        </li>
+        <li class="pub-item">
+          <a class="pub-title" href="https://doi.org/10.1126/sciadv.1400067">Membrane alternatives in worlds without oxygen: Creation of an azotosome</a>
+          <p class="pub-meta"><strong>Stevenson, J.</strong>, Lunine, J., &amp; Clancy, P. &middot; 2015 &middot; <em>Science Advances</em> 1(1), e1400067</p>
         </li>
       </ul>
       <p class="scholar-note">
