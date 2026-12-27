@@ -35,14 +35,19 @@
     }, 2200);
   };
 
-  const fallbackCopy = (address) => {
+  const fallbackCopy = (text) => {
+    const active = document.activeElement;
     const textarea = document.createElement('textarea');
-    textarea.value = address;
+    textarea.value = text;
     textarea.setAttribute('readonly', '');
     textarea.style.position = 'fixed';
+    textarea.style.top = '0';
+    textarea.style.left = '0';
+    textarea.style.fontSize = '16px';
     textarea.style.opacity = '0';
     document.body.appendChild(textarea);
     textarea.select();
+    textarea.setSelectionRange(0, text.length);
     let ok = false;
     try {
       ok = document.execCommand('copy');
@@ -50,11 +55,13 @@
       ok = false;
     }
     document.body.removeChild(textarea);
+    if (active instanceof HTMLElement) {
+      active.focus({ preventScroll: true });
+    }
     return ok;
   };
 
   copyBtn.addEventListener('click', async () => {
-    const address = parts.join('@');
     let copied = false;
 
     if (navigator.clipboard && navigator.clipboard.writeText) {
