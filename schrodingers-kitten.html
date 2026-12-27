@@ -47,12 +47,26 @@
 
   <header class="site-header">
     <div class="page-shell header-inner">
-      <a href="./" class="site-brand">James Stevenson</a>
+      <a href="./" class="site-brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <defs>
+            <mask id="brand-o">
+              <rect width="32" height="32" fill="#fff"/>
+              <path d="M1 17 A14 5 0 0 0 29 17" transform="rotate(-28 15 17)" fill="none" stroke="#000" stroke-width="5.2"/>
+            </mask>
+          </defs>
+          <path d="M1 17 A14 5 0 0 1 29 17" transform="rotate(-28 15 17)" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="15" cy="17" r="8.2" fill="var(--accent)" mask="url(#brand-o)"/>
+          <path d="M1 17 A14 5 0 0 0 29 17" transform="rotate(-28 15 17)" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="25.58" cy="9.25" r="3.3" fill="var(--accent-warm)"/>
+        </svg>
+        <span>James Stevenson</span>
+      </a>
       <nav class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="./#about">About</a></li>
-          <li><a href="./#background">Background</a></li>
           <li><a href="./#writing">Writing</a></li>
+          <li><a href="./#background">Background</a></li>
           <li><a href="./#contact">Say hi</a></li>
         </ul>
       </nav>
@@ -63,7 +77,7 @@
     <article>
       <header class="essay-header">
         <p class="essay-kicker">Essay &middot; Excerpt</p>
-        <h1 id="main-content" tabindex="-1">Schr&ouml;dinger&rsquo;s Kitten</h1>
+        <h1 id="main-content" class="kitten-title" tabindex="-1">Schr&ouml;dinger&rsquo;s Kitten</h1>
         <p class="essay-subtitle">The True Story of Fake Quantum Mechanics</p>
       </header>
 

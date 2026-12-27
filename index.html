@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#161512" media="(prefers-color-scheme: dark)">
-  <title>James Stevenson - Senior Staff Research Engineer in NYC</title>
-  <meta name="description" content="Personal website of James Stevenson, Senior Staff Research Engineer leading CBRN Responsibility Engineering at Google DeepMind in NYC.">
+  <title>James Stevenson</title>
+  <meta name="description" content="Personal website of James Stevenson. AI safety at Google DeepMind, computational chemistry, and principled approximations.">
   <link rel="canonical" href="https://jminuse.github.io/">
   <meta property="og:title" content="James Stevenson">
   <meta property="og:description" content="Senior Staff Research Engineer at Google DeepMind in NYC. AI safety, computational chemistry, and principled approximations.">
@@ -65,12 +65,26 @@
 
   <header class="site-header">
     <div class="page-shell header-inner">
-      <a href="./" class="site-brand">James Stevenson</a>
+      <a href="./" class="site-brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <defs>
+            <mask id="brand-o">
+              <rect width="32" height="32" fill="#fff"/>
+              <path d="M1 17 A14 5 0 0 0 29 17" transform="rotate(-28 15 17)" fill="none" stroke="#000" stroke-width="5.2"/>
+            </mask>
+          </defs>
+          <path d="M1 17 A14 5 0 0 1 29 17" transform="rotate(-28 15 17)" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="15" cy="17" r="8.2" fill="var(--accent)" mask="url(#brand-o)"/>
+          <path d="M1 17 A14 5 0 0 0 29 17" transform="rotate(-28 15 17)" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="25.58" cy="9.25" r="3.3" fill="var(--accent-warm)"/>
+        </svg>
+        <span>James Stevenson</span>
+      </a>
       <nav class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="#about">About</a></li>
-          <li><a href="#background">Background</a></li>
           <li><a href="#writing">Writing</a></li>
+          <li><a href="#background">Background</a></li>
           <li><a href="#contact">Say hi</a></li>
         </ul>
       </nav>
@@ -104,11 +118,45 @@
         </li>
         <li>
           <span class="topic-marker" aria-hidden="true">&sect;</span>
-          <span><strong>ML &amp; computational science</strong>: Physical chemistry, chemical physics, and the long history of people trying to avoid doing quantum mechanics.</span>
+          <span><strong>ML &amp; computational science</strong>: Physical chemistry, chemical physics, and the long history of people <a href="schrodingers-kitten.html">trying to avoid doing quantum mechanics</a>.</span>
         </li>
         <li>
           <span class="topic-marker" aria-hidden="true">&sect;</span>
           <span><strong>Biking &amp; NYC</strong>: Favorite routes across the five boroughs, and trying to beat the white citibikes over the Brooklyn Bridge.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="writing">
+      <h2>Writing &amp; Projects</h2>
+      <ul class="entry-list" role="list">
+        <li>
+          <a class="entry-card" href="schrodingers-kitten.html">
+            <div class="entry-card-top">
+              <span class="entry-card-title kitten-title">Schr&ouml;dinger&rsquo;s Kitten</span>
+              <span class="entry-card-tag">Essay &middot; Excerpt</span>
+            </div>
+            <p class="entry-card-desc">
+              &ldquo;Ever since quantum mechanics was discovered, it has been the goal of chemists to avoid it.&rdquo; The True Story of Fake Quantum Mechanics: how chemists spent decades dodging the Schr&ouml;dinger equation with classical approximations called Force Fields.
+            </p>
+          </a>
+        </li>
+        <li>
+          <div class="entry-card">
+            <div class="entry-card-top">
+              <a class="entry-card-title entry-card-title-link" href="https://jminuse.github.io/comicjk/">comicjk <span class="arrow" aria-hidden="true">&nearr;</span></a>
+              <span class="entry-card-tag">Archive &middot; Webcomic</span>
+            </div>
+            <p class="entry-card-desc">
+              A 938-strip webcomic I wrote and drew on math, history, and literature, reaching ~50,000 daily readers at its peak.
+            </p>
+            <p class="entry-card-sublinks">
+              Good places to start:
+              <a href="https://jminuse.github.io/comicjk/html/641.html">Materials Science</a> <span aria-hidden="true">&middot;</span>
+              <a href="https://jminuse.github.io/comicjk/html/301.html">Three Hundred and First</a> <span aria-hidden="true">&middot;</span>
+              <a href="https://jminuse.github.io/comicjk/html/894.html">Simulating the Mysterious</a>
+            </p>
+          </div>
         </li>
       </ul>
     </section>
@@ -177,40 +225,6 @@
       <p class="scholar-note">
         Full list (20+ publications, 2,200+ citations) on <a href="https://scholar.google.com/citations?user=AsYBcFIAAAAJ&amp;hl=en">Google Scholar</a>.
       </p>
-    </section>
-
-    <section class="section" id="writing">
-      <h2>Writing &amp; Projects</h2>
-      <ul class="entry-list" role="list">
-        <li>
-          <a class="entry-card" href="schrodingers-kitten.html">
-            <div class="entry-card-top">
-              <span class="entry-card-title">Schr&ouml;dinger&rsquo;s Kitten</span>
-              <span class="entry-card-tag">Essay &middot; Excerpt</span>
-            </div>
-            <p class="entry-card-desc">
-              The True Story of Fake Quantum Mechanics: how chemists spent decades dodging the Schr&ouml;dinger equation with classical approximations called Force Fields.
-            </p>
-          </a>
-        </li>
-        <li>
-          <div class="entry-card">
-            <div class="entry-card-top">
-              <a class="entry-card-title entry-card-title-link" href="https://jminuse.github.io/comicjk/">comicjk <span class="arrow" aria-hidden="true">&nearr;</span></a>
-              <span class="entry-card-tag">Archive &middot; Webcomic</span>
-            </div>
-            <p class="entry-card-desc">
-              A webcomic I wrote and drew on math, history, and literature, reaching ~50,000 daily readers at its peak.
-            </p>
-            <p class="entry-card-sublinks">
-              Good places to start:
-              <a href="https://jminuse.github.io/comicjk/html/641.html">Materials Science</a> <span aria-hidden="true">&middot;</span>
-              <a href="https://jminuse.github.io/comicjk/html/301.html">Three Hundred and First</a> <span aria-hidden="true">&middot;</span>
-              <a href="https://jminuse.github.io/comicjk/html/894.html">Simulating the Mysterious</a>
-            </p>
-          </div>
-        </li>
-      </ul>
     </section>
 
     <section class="section" id="contact">
